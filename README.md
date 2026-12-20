@@ -15,15 +15,15 @@
 
 같은 상황을 두 목소리로 비교해 보세요. 먼저 엔지니어가 **1:28.42**를 읽습니다. 두 가지 호칭으로 선두를 알린 뒤 스포터가 “왼쪽에 차!”와 “왼쪽 클리어야.”를 외칩니다. 실제 팩의 음원을 이어 붙인 예시로, 게임에서의 간격과 효과는 다를 수 있어요.
 
-아래 링크로 MP4를 열어 주세요. 미리보기가 표시되지 않으면 파일을 다운로드해 재생하세요.
+아래 목소리를 선택하면 브라우저에서 약 13초 분량의 무전 예시가 열립니다. 자동 재생이 꺼져 있다면 ▶ 버튼을 눌러 주세요.
 
 ### 마부힘 꽁치 · 형아 / 누나
 
-[▶ 무전 예시 듣기 (Ggongchi_KO · MP4)](Preview/Ggongchi_KO.mp4)
+[▶ 마부힘 꽁치 바로 듣기](https://bluery-286.github.io/crewchief-v4-korean/Preview/Ggongchi_KO.mp4?v=0.1.0-beta.1)
 
 ### 꽁치의 게임산책 내레이션 · 오빠 / 언니
 
-[▶ 무전 예시 듣기 (GameWalk_KO · MP4)](Preview/GameWalk_KO.mp4)
+[▶ 게임산책 내레이션 바로 듣기](https://bluery-286.github.io/crewchief-v4-korean/Preview/GameWalk_KO.mp4?v=0.1.0-beta.1)
 
 | 목소리 | 설치할 팩 | My name에서 고를 호칭 |
 | --- | --- | --- |
