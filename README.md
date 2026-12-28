@@ -1,4 +1,4 @@
-# Crew Chief V4 한국어 엔지니어·스포터팩 · v0.1.0-beta.1
+# Crew Chief V4 한국어 엔지니어·스포터팩 · v0.1.0-beta.2
 
 **“형아, 지금 선두야.”** 랩타임과 예상 연료량을 알려 주는 **레이스 엔지니어**부터 옆 차의 위치와 추월 후 빈 공간을 알려 주는 **스포터**까지, 두 역할 모두 한국어로 들어 보세요.
 
@@ -6,10 +6,19 @@
 
 ## Windows 베타 다운로드
 
-- [마부힘 꽁치 · 형아 / 누나 ZIP 받기](https://github.com/bluery-286/crewchief-v4-korean/releases/download/v0.1.0-beta.1/CrewChiefV4-Ggongchi_KO-Jim204-v0.1.0-beta.1-Windows.zip) · 658 MiB
-- [꽁치의 게임산책 · 오빠 / 언니 ZIP 받기](https://github.com/bluery-286/crewchief-v4-korean/releases/download/v0.1.0-beta.1/CrewChiefV4-GameWalk_KO-Jim204-v0.1.0-beta.1-Windows.zip) · 620 MiB
+- [마부힘 꽁치 · 형아 / 누나 ZIP 받기](https://github.com/bluery-286/crewchief-v4-korean/releases/download/v0.1.0-beta.2/CrewChiefV4-Ggongchi_KO-Jim204-v0.1.0-beta.2-Windows.zip) · 654 MiB
+- [꽁치의 게임산책 · 오빠 / 언니 ZIP 받기](https://github.com/bluery-286/crewchief-v4-korean/releases/download/v0.1.0-beta.2/CrewChiefV4-GameWalk_KO-Jim204-v0.1.0-beta.2-Windows.zip) · 615 MiB
+- [숫자 읽기 설정 파일만 받기](https://github.com/bluery-286/crewchief-v4-korean/releases/download/v0.1.0-beta.2/sounds_config.txt)
 
-[릴리스와 SHA-256 확인](https://github.com/bluery-286/crewchief-v4-korean/releases/tag/v0.1.0-beta.1) · [피드백 보내기](https://github.com/bluery-286/crewchief-v4-korean/issues/new)
+[릴리스와 SHA-256 확인](https://github.com/bluery-286/crewchief-v4-korean/releases/tag/v0.1.0-beta.2) · [피드백 보내기](https://github.com/bluery-286/crewchief-v4-korean/issues/new)
+
+## 이번 버전에서 바뀐 것 · v0.1.0-beta.2
+
+- **마부힘 꽁치**: “트랙 리밋”과 “드라이브 스루”가 들어간 무전 28문장을 또박또박한 우리말 발음으로 다시 만들었습니다.
+- **두 팩 공통**: 1,100~1,999를 “십팔 백”처럼 읽던 문제를 고치는 `sounds_config.txt`를 넣었습니다. 파일을 넣으면 1,800을 “천팔백”으로 읽습니다. 아래 3단계대로 파일을 직접 넣어야 적용됩니다.
+- **게임산책 내레이션**: 음성은 그대로입니다. 이미 beta.1을 쓰고 있다면 `sounds_config.txt`만 받아도 됩니다.
+
+롤링 스타트에서 왼쪽과 오른쪽을 반대로 안내한다는 의견도 확인했습니다. 두 팩의 음성은 좌우가 맞고, 어느 쪽인지는 Crew Chief 앱이 순위로 판단합니다. 음성팩으로는 고칠 수 없으니 출발 줄은 게임 화면을 우선해 주세요.
 
 ## 무전 미리듣기
 
@@ -53,12 +62,24 @@
 
 GitHub의 **Releases**에서 원하는 목소리의 `Windows.zip`을 받으세요. 자동으로 제공되는 `Source code` 압축 파일에는 설치용 음성팩이 없습니다.
 
+이미 beta.1을 설치했다면 Crew Chief를 종료하고, 만들어 둔 복사본에 새 ZIP의 **Sounds 안의 내용**을 덮어쓰면 됩니다. 이때 나오는 덮어쓰기 안내는 정상입니다.
+
 1. Crew Chief를 종료하고 기존 사운드 경로, Chief voice, Spotter voice, My name 설정을 기록하세요. 기본 경로는 `%LOCALAPPDATA%\CrewChiefV4\sounds`입니다.
 2. 기본 Jim 사운드팩의 `sound_pack_version_info.txt`가 204인지 확인한 뒤 기존 sounds 폴더 전체를 새 위치에 복사하세요. 파일이 없거나 버전이 204와 다르면 호환성이 확인될 때까지 설치를 멈추세요. 버전 숫자를 직접 수정하지 마세요. 원본은 그대로 보관하세요.
 3. 내려받은 ZIP을 별도로 풀고 **Sounds 안의 내용만** 복사본에 합치세요. 예를 들어 복사본 바로 아래에 `alt\Ggongchi_KO` 또는 `alt\GameWalk_KO`가 보여야 합니다. 두 팩을 함께 설치해도 됩니다. 동일한 파일을 덮어쓰라는 안내가 뜨면 중단하고 다른 음성팩이 없는 기본 사본을 사용하세요.
 4. Crew Chief를 다시 열고 **Properties**에서 **Sound Pack**을 검색하세요. **Override default Sound Pack location**에 복사본의 전체 경로를 입력하고 **Save and restart**를 누르세요. **Chief voice**와 **Spotter voice**를 위 표의 같은 팩으로 맞추고 **My name**을 고른 뒤 재시작하세요.
 5. 게임을 선택하고 **Start Application**을 누른 뒤 게임을 실행하세요. 정차 상태에서 낮은 볼륨으로 라디오 체크를 하고 연습 주행에서 좌우 안내와 숫자를 확인하세요. 호칭이 안 들리면 선택한 팩과 호칭, 개인화 간격을 확인하세요.
 6. 원래대로 돌아가려면 기존 사운드 경로와 세 가지 선택값을 복원하고 앱을 다시 시작하세요.
+
+## 3. 숫자를 우리말로 읽게 하기
+
+ZIP에 들어 있거나 Releases에서 따로 받은 `sounds_config.txt`는 음성 폴더가 아니라 **Crew Chief 설정 폴더**에 넣어야 합니다.
+
+1. Crew Chief를 종료하세요.
+2. 파일 탐색기 주소창에 `%LOCALAPPDATA%\CrewChiefV4`를 입력해 폴더를 여세요.
+3. `sounds_config.txt`를 그 폴더에 넣고 Crew Chief를 다시 여세요. 같은 이름의 파일이 이미 있다면 덮어쓰지 말고, 파일 안의 설정 세 줄만 옮겨 적으세요.
+
+이 설정은 Crew Chief의 모든 음성에 적용됩니다. 영어 음성으로 돌아갈 때는 새로 넣은 파일을 지우세요. 원래 있던 파일에 옮겨 적었다면 추가한 세 줄만 지우세요.
 
 베타판입니다. 두 팩의 숫자 조합, 엔진 소음 속 음량, 클리어 안내 시점은 게임과 오디오 환경에 따라 달라질 수 있습니다.
 
@@ -73,3 +94,5 @@ New to Crew Chief? Install CrewChiefV4.msi from the [official forum](https://the
 Choose Ggongchi_KO (형아 or 누나) or GameWalk_KO (오빠 or 언니). Listen to the stitched examples in Preview. The selected greeting may play before lap times, race lead or fuel estimates, subject to the personalisation interval.
 
 Close Crew Chief and save your settings. Copy the complete Jim 204 sounds folder to a new location. Merge only the contents of Sounds into that copy, avoiding file overwrites. If the pack version differs from 204, stop. In Properties, set Override default Sound Pack location to the copy, click Save and restart, select the same pack for Chief and Spotter, choose the matching My name and restart again. Test at low volume before driving. Restore the original path, voices and name to roll back. In-game timing and volume may vary by setup. Please report issues with the version, pack, game and what you heard.
+
+New in v0.1.0-beta.2: 28 Ggongchi_KO lines regenerated with clearer Korean pronunciation. To hear 1,800 as "cheon-palbaek" instead of "18 hundred", close Crew Chief and copy `sounds_config.txt` to `%LOCALAPPDATA%\CrewChiefV4`. If that file already exists, add the three settings to it. This setting applies to every voice, so when returning to an English voice, delete the file if you added it, or only the three settings if you edited an existing file. To update from beta.1, copy the contents of Sounds over your existing copy.
